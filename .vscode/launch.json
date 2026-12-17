@@ -1,0 +1,21 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Toy",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/mosaic.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "args": [
+                "--images_glob", "C:/Users/petro/Downloads/Samples/img/*jpg",
+                "--depth_folder", "C:/Users/petro/Downloads/toy_depth",
+                "--out_folder", "C:/Users/petro/Downloads/toy_out",
+            ]
+        },
+    ]
+}
