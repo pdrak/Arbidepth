@@ -12,9 +12,9 @@
             "console": "integratedTerminal",
             "justMyCode": true,
             "args": [
-                "--images_glob", "C:/Users/petro/Downloads/Samples/img/*jpg",
-                "--depth_folder", "C:/Users/petro/Downloads/toy_depth",
-                "--out_folder", "C:/Users/petro/Downloads/toy_out",
+                "--images_glob", "./samples/*jpg",
+                "--depth_folder", "./samples/toy_depth",
+                "--out_folder", "./samples/toy_out",
             ]
         },
     ]
